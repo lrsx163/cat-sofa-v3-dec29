@@ -150,11 +150,7 @@ def sofa():
     poly([(772, 566), (782, 528), (800, 560)], TEAL_D)   # dent ears
     poly([(812, 560), (832, 528), (842, 568)], TEAL_D)
     arc(748, 700, 62, 30, 0.2, 2.6, 16, TEAL_D)          # dent tail curl
-    for a in (0.4, 1.1, 1.9, 2.7, 3.6, 4.4, 5.2, 5.9):   # fabric wrinkles
-        x0 = int(806 + 84 * math.cos(a))
-        y0 = int(640 + 76 * math.sin(a))
-        line(x0, y0, int(806 + 112 * math.cos(a)), int(640 + 100 * math.sin(a)),
-             5, TEAL_D)
+    line(524, 596, 896, 596, 6, TEAL_D)         # seat cushion top edge
     # claw tears on the left arm: three short curved slashes, stuffing leaking
     for k in range(3):
         x = 448 + k * 24
@@ -200,10 +196,10 @@ def fur_tuft(x, y, s=1.0):
 
 
 def scattered_fur():
-    spots = [(560, 560), (660, 520), (880, 560), (760, 640), (852, 700),
-             (620, 700), (950, 640), (470, 760), (700, 780), (420, 880),
-             (560, 880), (660, 940), (940, 920), (380, 820), (520, 960),
-             (806, 560), (730, 596), (884, 620)]
+    spots = [(660, 520), (880, 560), (760, 640), (852, 700),
+             (950, 640), (470, 760), (420, 880),
+             (660, 940), (940, 920), (520, 960),
+             (806, 560), (884, 620)]
     for x, y in spots:
         fur_tuft(x, y, 1.1)
     # a few tufts still drifting in the air
